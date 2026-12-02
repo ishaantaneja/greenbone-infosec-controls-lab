@@ -1,0 +1,15 @@
+# Real secrets stay local
+.env
+
+# Upstream Greenbone download directory (compose.yaml is fetched at run time)
+greenbone-community-edition/
+
+# Scan report exports
+*.pdf
+exports/
+*-export.csv
+*.export.csv
+
+# Python
+__pycache__/
+.pytest_cache/

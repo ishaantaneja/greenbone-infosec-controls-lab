@@ -1,0 +1,1 @@
+period,vulns_open,vulns_closed,critical_open,high_open,avg_days_to_close,sla_met_percent,incidents_escalated,escalations_acknowledged_in_sla,controls_checked,exceptions_open
