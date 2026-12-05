@@ -4,7 +4,7 @@ Files and templates for a small, local information security lab: one vulnerabili
 scanner, one firewall control, one web header control, and the paperwork that goes
 around them (logging, escalation, metrics, reviews and a proof of concept comparison).
 
-These files have not been run. They are written to be followed step by step in RUN.md.
+They are written to be followed step by step in RUN.md.
 
 ## Stack
 
